@@ -2,29 +2,27 @@
   <img src="./profile-banner.png" alt="Abhishek Vishwakarma" width="100%">
 </p>
 
-<p align="center"><strong>Android development · Web apps · Computer vision</strong></p>
-
-<p align="center">
-  <a href="#rummyscore">Featured project</a> · <a href="#selected-projects">Selected projects</a>
-</p>
-
-I’m Abhishek, an IT student in Mumbai. I build Android apps and full-stack web projects, and I’m exploring data science and computer vision.
+<p align="center"><strong>Android development · Full-stack web · Computer vision</strong></p>
 
 ## RummyScore
 
 <img src="./rummyscore-icon.png" alt="" width="72" align="right">
 
-Track Points, Pool 101, and Pool 201 games on Android, or practice 13-card Points Rummy offline against the computer.
+**An Android scorekeeper and practice game for Indian Rummy.** Track Points, Pool 101, and Pool 201 games or play 13-card Points Rummy offline against the computer.
 
-`Kotlin` · `Jetpack Compose` · `Room`
+<a href="https://github.com/helloabhi-123/Rummy-Score/releases/download/v1.3.0-preview.8/RummyScore-1.3.0-preview.8.apk"><img src="./download-android.png" width="224" alt="Download Android preview APK"></a>
 
-**[Download the Android preview APK ↗](https://github.com/helloabhi-123/Rummy-Score/releases/download/v1.3.0-preview.8/RummyScore-1.3.0-preview.8.apk)** · [Source code](https://github.com/helloabhi-123/Rummy-Score) · [Release notes](https://github.com/helloabhi-123/Rummy-Score/releases/tag/v1.3.0-preview.8)
+[Source code](https://github.com/helloabhi-123/Rummy-Score) · [Release notes](https://github.com/helloabhi-123/Rummy-Score/releases/tag/v1.3.0-preview.8) · `Kotlin` `Jetpack Compose` `Room`
 
-[![RummyScore practice table showing the draw piles, grouped cards, and penalty points](./rummyscore-table.png)](https://github.com/helloabhi-123/Rummy-Score)
+| Practice table | Round scores |
+| :---: | :---: |
+| [![RummyScore practice table with grouped cards and penalty points](./rummyscore-table.png)](./rummyscore-table.png) | [![RummyScore score table showing each player's completed round points](./rummyscore-round-scores.png)](./rummyscore-round-scores.png) |
 
 ## Selected projects
 
-- **[AI Trip Planner](https://github.com/helloabhi-123/AI-Trip-Planner-Travel-management-system)** · Generates travel itineraries from a budget, trip length, and travel preferences.
-- **[Chat Box](https://github.com/helloabhi-123/Chat-Box)** · A full-stack chatbot built with React and Spring Boot.
-- **[Monkey Jumper](https://github.com/helloabhi-123/MonkeyJumper_Project)** · A browser game with score tracking and a Node.js backend.
-- **[React Object Detection](https://github.com/helloabhi-123/React_Object_Detection)** · A computer vision project built with React.
+| Project | What it does |
+| :--- | :--- |
+| **[AI Trip Planner](https://github.com/helloabhi-123/AI-Trip-Planner-Travel-management-system)** | Builds itineraries from a budget, trip length, and travel preferences. |
+| **[Chat Box](https://github.com/helloabhi-123/Chat-Box)** | Full-stack chatbot with React and Spring Boot. |
+| **[Monkey Jumper](https://github.com/helloabhi-123/MonkeyJumper_Project)** | Browser game with score tracking and a Node.js backend. |
+| **[React Object Detection](https://github.com/helloabhi-123/React_Object_Detection)** | Computer vision project built with React. |
